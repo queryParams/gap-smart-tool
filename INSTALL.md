@@ -75,7 +75,7 @@
 ## Модели распознавания (по желанию)
 Приложение понимает речь и без них. Модели **Vosk+** и **GigaAM** распознают точнее — особенно в шумном салоне.
 
-1. Скачайте **[`GapSmartTool-models.zip`](https://github.com/queryParams/gap-smart-tool/releases/download/v2.1.0/GapSmartTool-models.zip)** (около 300 МБ). Модели одни для всех версий начиная с 2.1.0.
+1. Скачайте **[`GapSmartTool-models.zip`](https://github.com/queryParams/gap-smart-tool/releases/download/stt_models/GapSmartTool-models.zip)** (около 300 МБ). Модели одни для всех версий начиная с 2.1.0.
 2. Распакуйте и скопируйте папку **`models`** на флешку — рядом с файлами из шага 3:
    ```
    📁 b832bc61472727635baffcf25dd28e9f239273e2
