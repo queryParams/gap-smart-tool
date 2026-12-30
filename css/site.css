@@ -155,12 +155,12 @@ html.js .hu.in{opacity:1;transform:none;transition:transform 1.4s var(--ease),op
 @keyframes prog{to{width:100%}}
 .hint{display:inline-flex;align-items:center;gap:8px;color:var(--muted);font-size:13.5px;margin-top:12px}
 .hint svg{width:16px;height:16px;color:var(--gold)}
-  background:linear-gradient(180deg,var(--bg) 80%,rgba(5,6,7,0))}
 
 /* коротко о главном */
 .answers{display:grid;grid-template-columns:repeat(12,1fr);gap:18px;margin-top:54px}
 .ans{grid-column:span 4;padding:30px 30px 28px;display:flex;flex-direction:column;overflow:hidden}
-.ans.sm{grid-column:span 3;padding:24px}
+.ans.sm{grid-column:span 4;padding:24px}
+.ans.sm.w{grid-column:span 6}
 .ans .q{font:600 14px/1.3 Onest;color:var(--gold);display:flex;align-items:center;gap:10px}
 .ans .q svg{width:22px;height:22px;flex:none}
 .ans h3{font-size:clamp(26px,2.6vw,34px);font-weight:800;margin-top:16px;line-height:1.08}
@@ -647,6 +647,7 @@ html.js .rv.d1{transition-delay:.08s}html.js .rv.d2{transition-delay:.16s}html.j
   .drv-speed{margin-top:20px;padding:18px 0 0;border-left:0;border-top:1px solid var(--edge)}
   .drv-voice{margin-left:0}
   .ans,.ans.sm{grid-column:span 6}
+  .ans.sm.w:last-child{grid-column:span 12}
   .tile,.tile.w3{grid-column:span 3}
   .help{grid-template-columns:1fr}
   .nope{grid-template-columns:1fr 1fr}
@@ -657,6 +658,7 @@ html.js .rv.d1{transition-delay:.08s}html.js .rv.d2{transition-delay:.16s}html.j
   section{padding-top:90px}
   .answers{gap:12px}
   .ans,.ans.sm,.tile,.tile.w3{grid-column:span 12}
+  .ans.sm.w{grid-column:span 12}
   .bento{grid-template-columns:1fr}
   .tile,.tile.w3,.also{grid-column:auto}
   .foot .wrap{grid-template-columns:1fr}
