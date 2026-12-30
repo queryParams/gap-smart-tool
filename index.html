@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GAP Smart Tool — бесплатное приложение для Geely Atlas Pro и Belgee X70</title>
+<meta name="description" content="Не прошивка, а приложение для штатной магнитолы Geely Atlas Pro и Belgee X70: климат, окна и поездки на одном экране, кнопка руля, голос без интернета, Android Auto по Wi-Fi. Бесплатно, ставится с флешки.">
+<meta property="og:title" content="GAP Smart Tool — приложение для Geely Atlas Pro и Belgee X70">
+<meta property="og:description" content="Бесплатное приложение для Geely Atlas Pro и Belgee X70. Не прошивка: ставится с флешки и удаляется в одно нажатие.">
+<meta property="og:image" content="https://queryparams.github.io/gap-smart-tool/img/car.webp">
+<link rel="icon" href="img/icon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#050607">
+<link rel="stylesheet" href="css/site.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<div class="ambient"></div><div class="grain"></div>
+
+<header class="top" id="top">
+  <div class="wrap bar">
+    <a class="logo" href="#" aria-label="GAP Smart Tool"><b>GAP</b><small>SMART TOOL</small></a>
+    <nav class="nav" aria-label="Главные разделы">
+      <a href="#demo">Попробовать</a>
+      <a href="#fit">Подойдёт ли</a>
+      <a href="#install">Установка</a>
+      <a href="#faq">Вопросы</a>
+    </nav>
+    <div class="navx" id="navx">
+      <button class="navx-b" id="navxB" aria-expanded="false" aria-controls="navxM"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg><span class="w">Ещё</span><span class="m">Разделы</span></button>
+      <nav class="navx-m" id="navxM" aria-label="Все разделы">
+        <a class="pri" href="#demo">Попробовать</a>
+        <a href="#answers">Коротко о главном</a>
+        <a href="#features">Возможности</a>
+        <a class="pri" href="#fit">Подойдёт ли</a>
+        <a class="pri" href="#install">Скачать и установить</a>
+        <a href="#nope">Чего в GAP не будет</a>
+        <a class="pri" href="#faq">Вопросы и ответы</a>
+        <a href="#zen">Дзен проекта</a>
+        <a href="#help">Сообщить об ошибке</a>
+        <a href="#changes">Что нового</a>
+        <a class="pri" href="guide.html">Руководство</a>
+      </nav>
+    </div>
+    <a class="btn guide" href="guide.html" aria-label="Руководство"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path d="M4 19V5M8 7h7M8 11h7"/></svg><span>Руководство</span></a>
+    <a class="btn heart" href="https://queryparams.github.io/gap-smart-tool/donate.html" aria-label="Поддержать автора"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21s-7.5-4.6-9.6-9.2C.9 8.5 3 4.5 6.8 4.5c2.1 0 3.6 1.1 4.6 2.6l.6.9.6-.9c1-1.5 2.5-2.6 4.6-2.6 3.8 0 5.9 4 4.4 7.3C19.5 16.4 12 21 12 21z"/></svg><span>Поддержать</span></a>
+    <a class="btn gold" href="#install" data-flow="install"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 20h16"/></svg>Скачать <span class="js-ver"></span></a>
+  </div>
+</header>
+
+<!-- ГЕРОЙ -->
+<section class="hero">
+  <div class="wrap">
+    <a class="pill rv" href="#changes"><b id="pillVer">Что нового</b> <span id="pillTxt">в последней версии</span> <i>↓</i></a>
+    <div class="app-id rv d1">
+      <img class="app-ic" src="img/icon.svg" width="148" height="148" alt="Значок приложения GAP Smart Tool">
+      <div class="app-tx">
+        <h1>GAP <span class="shine">Smart Tool</span></h1>
+        <p class="app-for">Приложение для штатной магнитолы <b>Geely&nbsp;Atlas&nbsp;Pro</b> и&nbsp;<b>Belgee&nbsp;X70</b></p>
+      </div>
+    </div>
+    <p class="lead rv d2">Климат, окна и журнал поездок на одном экране, своя кнопка на руле, голосовые команды без интернета,
+      сценарии и Android Auto по Wi-Fi. Бесплатно.</p>
+    <div class="cta rv d3">
+      <a class="btn gold" href="#install" data-flow="install">Скачать и установить</a>
+      <a class="btn" href="#fit">Подойдёт ли?</a>
+    </div>
+    <a class="cta-guide rv d3" href="guide.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path d="M4 19V5M8 7h7M8 11h7"/></svg>Уже поставили? Руководство по всем экранам и настройкам →</a>
+    <div class="nofw rv d4" role="note" id="nofw">
+      <p class="nofw-h">Это <em>приложение</em>,<br>а не прошивка</p>
+      <ul class="nofw-l">
+        <li><b>Прошивка остаётся штатной</b><span>Её номер в «О системе» не меняется</span></li>
+        <li><b>Ставится с флешки — в машине пара минут</b><span>Как приложение на телефон — поверх штатной системы</span></li>
+        <li><b>Удаляется одной кнопкой</b><span>И от GAP на магнитоле ничего не остаётся</span></li>
+      </ul>
+    </div>
+  </div>
+  <div class="stage" id="demo">
+    <div class="halo"><img id="haloImg" src="img/climate.webp" alt=""></div>
+    <div class="hu" id="hu">
+      <div class="screen" id="proto">
+        <div class="splash" id="splash"><div class="logo"><b>GAP</b><small>SMART TOOL</small></div></div>
+        <div class="plq" id="plq"><div class="ic" id="plqIc"></div><div class="tx"><div class="t" id="plqT"></div><div class="s" id="plqS"></div></div><div class="yn" id="plqYN"></div><div class="bar8" id="plqBar" hidden><i></i></div></div>
+        <div class="tip" id="tip"></div>
+        <div class="finger" id="finger"></div>
+      </div>
+    </div>
+  </div>
+  <div class="wrap">
+    <p class="hu-cap" id="huCap"></p>
+    <div class="tour" id="tour"></div>
+    <div class="hint"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11V5a2 2 0 1 1 4 0v5l4.4.9a2 2 0 0 1 1.6 2.2l-.7 5A2 2 0 0 1 16.3 20H11a2 2 0 0 1-1.6-.8L6 15"/></svg>Нажимайте прямо на экран: меню, плитки, кнопки климата, часы. Полоса снизу — штатная, с GAP она остаётся</div>
+    <div class="panel drv" id="drv">
+      <div class="drv-head"><h3>Кнопка руля, голос и скорость</h3><p>Действуют на экран выше — как в машине.</p></div>
+      <div class="drv-grid">
+        <div class="drv-c drv-wheel">
+          <div class="wheel">
+              <div class="wbox">
+                <svg class="rim" viewBox="40 0 925 905" aria-hidden="true">
+                  <defs>
+                    <linearGradient id="wgRim" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3b3e45"/><stop offset=".5" stop-color="#202226"/><stop offset="1" stop-color="#2b2d32"/></linearGradient>
+                    <linearGradient id="wgSpoke" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a2c31"/><stop offset="1" stop-color="#16171a"/></linearGradient>
+                    <linearGradient id="wgChrome" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#eceef2"/><stop offset=".45" stop-color="#8a8d95"/><stop offset=".7" stop-color="#d4d7dc"/><stop offset="1" stop-color="#7d8088"/></linearGradient>
+                    <linearGradient id="wgBtn" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2e3036"/><stop offset="1" stop-color="#1a1b1f"/></linearGradient>
+                    <linearGradient id="wgRoll" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#55585f"/><stop offset="1" stop-color="#1f2024"/></linearGradient>
+                    <radialGradient id="wgHub" cx=".5" cy=".3" r=".8"><stop offset="0" stop-color="#34363c"/><stop offset="1" stop-color="#16171a"/></radialGradient>
+                    <filter id="wgGlow" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="2.4"/></filter>
+                    <clipPath id="wgLoupe"><circle cx="215" cy="735" r="160"/></clipPath>
+                    <path id="wgBlank" d="M167 487H180V493C180 499 184 503 190 503H236V531H203C187 531 175 526 169 517C165 509 165 497 167 487Z"/>
+                    <g id="wgSpk">
+                      <path d="M300 382C245 386 196 404 168 440C150 465 146 505 156 530C166 552 196 566 240 568H300Z" fill="url(#wgSpoke)"/>
+                      <path d="M300 406L230 420C205 425 180 434 166 450C153 466 148 488 149 505C150 520 160 534 180 538C190 540 200 540 210 540H300V532H203C186 532 174 527 168 517C163 506 164 489 169 475C177 455 200 439 226 433L243 429L300 418Z" fill="url(#wgChrome)"/>
+                      <path d="M300 418L243 429L226 433C200 439 177 455 169 475C164 489 163 506 168 517C174 527 186 532 203 532H300Z" fill="#060708"/>
+                      <g fill="url(#wgBtn)" stroke="#060708" stroke-width="2.2" stroke-linejoin="round">
+                        <path d="M243 430L226 434C201 440 178 456 170 476L167 487H180C180 480 186 474 198 472L237 462Z"/>
+                        <path d="M243 430L300 419V446L237 462Z"/>
+                        <path d="M198 472L218 467V502H187C182 502 179 498 179 493V486C179 479 187 474 198 472Z"/>
+                        <path d="M218 467L260 456V502H218Z"/>
+                        <path d="M260 456L300 446V502H260Z"/>
+                        <use href="#wgBlank"/>
+                        <path d="M236 503H300V531H236Z"/>
+                      </g>
+                      <rect x="224" y="475" width="32" height="17" rx="4" fill="url(#wgRoll)" stroke="#0a0a0b" stroke-width="1.5"/>
+                    </g>
+                    <g id="wgIcL">
+                      <g fill="none" stroke="#cfd2d8" stroke-width="1.6" stroke-linecap="round">
+                        <path d="M202 461a7 7 0 0 1 14 0M209 461l3.5-4"/><path d="M189 486.5h10M190 491.5h8"/><path d="M272 474h14M272 479h14M272 484h14"/>
+                      </g>
+                      <g fill="#cfd2d8" font-family="Exo 2,sans-serif" font-weight="700" text-anchor="middle">
+                        <text x="271" y="442" font-size="10">LIM</text><text x="240" y="472.5" font-size="5.5">RES/+</text><text x="240" y="499" font-size="5.5">SET/-</text>
+                      </g>
+                      <path d="M251 512q0 9 9 11l2.5-3-3-2.4-2 1.5q-3-1.5-4.4-4.4l1.5-2-2.4-3z" fill="#34c759"/>
+                      <path d="M287 523q-1-8-9-10l-2.5 3 3 2.4 2-1.5q3 1.5 4.4 4.4l-1.5 2 2.4 3z" fill="#ff453a"/>
+                    </g>
+                  </defs>
+                  <path d="M346 600 395 784Q399 800 417 800H589Q607 800 611 784L666 590" fill="none" stroke="#1a1b1f" stroke-width="30" stroke-linejoin="round"/>
+                  <path d="M362 600 408 773Q411 787 425 787H581Q595 787 598 773L650 592" fill="none" stroke="url(#wgChrome)" stroke-width="5" stroke-linejoin="round"/>
+                  <use href="#wgSpk"/>
+                  <use href="#wgIcL"/>
+                  <use href="#wgSpk" transform="matrix(-1 0 0 1 1004 0)"/>
+                  <g fill="none" stroke="#cfd2d8" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round">
+                    <rect x="725" y="433" width="12" height="9" rx="1.5"/><path d="M729 445h11a1.5 1.5 0 0 0 1.5-1.5V437"/>
+                    <path d="M789 452h9a4.5 4.5 0 0 1 0 9h-7M792.5 448.5l-3.5 3.5 3.5 3.5"/>
+                    <path d="M729 472v14l-9-7z"/><path d="M803 482v14l9-7z"/>
+                    <path d="M794 514h3.5l5-4.5v15l-5-4.5H794zM791 510l19 15"/>
+                  </g>
+                  <g fill="#cfd2d8"><path d="M764 466.5l3.5 4h-7zM764 501l3.5-4h-7z"/></g>
+                  <text x="740" y="521" fill="#cfd2d8" font-family="Exo 2,sans-serif" font-size="9.5" font-weight="700" text-anchor="middle">MODE</text>
+                  <path d="M312 372Q500 330 688 372Q708 377 708 398V545Q708 590 670 628Q600 672 500 670Q400 672 330 628Q292 590 292 545V398Q292 377 312 372Z" fill="url(#wgHub)" stroke="#3a3c42" stroke-width="2"/>
+                  <path d="M418 463Q500 449 582 463Q587 483 578 503Q500 517 422 503Q413 483 418 463Z" fill="#141518" stroke="url(#wgChrome)" stroke-width="4"/>
+                  <text x="500" y="560" fill="#44464c" font-family="Exo 2,sans-serif" font-size="11" font-weight="700" letter-spacing="2" text-anchor="middle">AIRBAG</text>
+                  <ellipse cx="502" cy="442" rx="395" ry="394" fill="none" stroke="url(#wgRim)" stroke-width="90"/>
+                  <ellipse cx="502" cy="442" rx="440" ry="439" fill="none" stroke="#000" stroke-opacity=".5" stroke-width="1.5"/>
+                  <ellipse cx="502" cy="442" rx="350" ry="349" fill="none" stroke="#000" stroke-opacity=".6" stroke-width="1.5"/>
+                  <ellipse cx="502" cy="442" rx="356" ry="355" fill="none" stroke="#8a8d94" stroke-opacity=".45" stroke-dasharray="4 5" stroke-width="1.5"/>
+                  <path d="M155 250A395 394 0 0 1 849 250" fill="none" stroke="#fff" stroke-opacity=".06" stroke-width="14" stroke-linecap="round"/>
+                  <use href="#wgBlank" fill="none" stroke="var(--gold)" stroke-width="2.4"/>
+                  <path d="M203 533V573" stroke="var(--gold)" stroke-width="3" stroke-opacity=".8"/>
+                  <circle cx="215" cy="735" r="164" fill="#08090a" stroke="var(--gold)" stroke-width="5"/>
+                  <g clip-path="url(#wgLoupe)"><g transform="translate(215 735) scale(2.4) translate(-228 -500)"><use href="#wgSpk"/><use href="#wgIcL"/></g></g>
+                  <g class="wbvis" transform="translate(215 735) scale(2.4) translate(-228 -500)">
+                    <use class="wb-glow" href="#wgBlank" filter="url(#wgGlow)"/>
+                    <use class="wb-face" href="#wgBlank"/>
+                    <path class="wb-ring" d="M167 487H180V493C180 499 184 503 190 503H236V531H203C187 531 175 526 169 517C165 509 165 497 167 487Z" pathLength="100"/>
+                  </g>
+                </svg>
+                <div class="wbtn" id="wbtn" role="button" tabindex="0" aria-label="Пустая кнопка руля"></div>
+              </div>
+              <p class="wstat" id="wstat"></p>
+            </div>
+        </div>
+        <div class="drv-c drv-gest">
+          <div class="drv-t">Пустая кнопка — ваша</div>
+          <p class="drv-p">Золотая кнопка на руле: коротко, дважды или удержание — у каждого своё действие.</p>
+          <div class="gest" id="gest"></div>
+        </div>
+        <div class="drv-c drv-voice">
+          <div class="drv-t">Голос — без интернета</div>
+          <p class="drv-p">Нажмите фразу — как будто сказали её в машине.</p>
+          <div class="chips" id="phrases"></div>
+        </div>
+        <div class="drv-c drv-speed">
+          <div class="drv-t">За рулём</div>
+          <div class="speed" id="speedBox"><b id="speedVal">0</b><span>км/ч</span></div>
+          <div class="spd"><input type="range" id="speed" min="0" max="120" value="0" aria-label="Скорость"><div class="spd-m" aria-hidden="true"><span style="--p:0">0</span><span class="lim" style="--p:.125">15</span><span style="--p:.5">60</span><span style="--p:1">120</span></div></div>
+          <p class="lockcap" id="lockCap"></p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- КОРОТКО О ГЛАВНОМ -->
+<section id="answers">
+  <div class="wrap">
+    <div class="rv center"><div class="kicker">Отвечаем сразу</div><h2>Коротко о главном</h2>
+      <p class="lead">Остальное — в <a href="#faq">вопросах и ответах</a> и в кнопке «Есть вопрос?» справа внизу.</p></div>
+    <div class="answers">
+      <article class="panel ans sm rv" id="a-warranty">
+        <div class="q">«А гарантия не слетит?»</div>
+        <h3>Прошивку GAP не трогает</h3>
+        <p>Но приложение неофициальное: как к нему отнесётся дилер, предсказать нельзя, и риски — на том, кто решил
+          поставить его себе. Перед дилером удалите GAP: «Настройки» → «Приложение» → «Удалить GAP».</p>
+      </article>
+      <article class="panel ans sm rv d1" id="a-fit">
+        <div class="q">«Подойдёт моей машине?»</div>
+        <h3>Только Atlas Pro и Belgee X70</h3>
+        <p>И не на любой прошивке — проверьте по главному экрану магнитолы.</p>
+        <div class="go"><a class="more" href="#fit">Сравнить главный экран →</a></div>
+      </article>
+      <article class="panel ans sm rv d2" id="a-stick">
+        <div class="q">«Флешку оставлять в машине?»</div>
+        <h3>Нет, после установки выньте</h3>
+        <p>Иначе при каждом включении установка запустится снова и может вернуть старую версию поверх обновления.</p>
+      </article>
+      <article class="panel ans sm rv d3" id="a-net">
+        <div class="q">«Нужен интернет?»</div>
+        <h3>Нет. Голос распознаётся прямо в машине</h3>
+        <p>Интернет нужен только для обновления по воздуху: раз в сутки GAP спрашивает у GitHub номер новой версии. Журнал работы — в нём есть и текст команд — остаётся в магнитоле: на флешку попадает, только если вы сами его сохраните или вставите флешку установки.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ВОЗМОЖНОСТИ -->
+<section id="features">
+  <div class="wrap">
+    <div class="rv center"><div class="kicker">Что умеет</div><h2>Всё нужное — под рукой</h2>
+      <p class="lead">Нажмите на карточку — покажем экран целиком. Это настоящие снимки приложения.</p></div>
+    <div class="bento" id="bento"></div>
+    <a class="guide-cta rv" href="guide.html">
+      <i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path d="M4 19V5M8 7h7M8 11h7"/></svg></i>
+      <div><b>Подробное руководство</b><span>Каждый экран и каждая настройка — что делает и куда нажимать, с картинками. Можно сохранить в PDF.</span></div>
+      <em>Открыть →</em>
+    </a>
+  </div>
+</section>
+
+<!-- ПОДОЙДЁТ ЛИ -->
+<section id="fit">
+  <div class="wrap">
+    <div class="rv center"><div class="kicker">Перед установкой</div><h2>Подойдёт ли вашей машине</h2>
+      <p class="lead">Сравните главный экран магнитолы с картинками — обычно этого достаточно.</p></div>
+    <div class="lcmp">
+      <figure class="panel lc ok rv" id="lcOk">
+        <div class="lcv"><i>✓</i>Такой — GAP работает</div>
+        <div class="lscr"><img src="img/fit-ok.webp" width="800" height="333" loading="lazy" alt="Фото главного экрана подходящей прошивки: крупные часы слева, значки приложений в ряд, внизу штатная полоса"></div>
+        <figcaption>Крупные часы слева, значки приложений в ряд, чёрточки страниц над полосой.</figcaption>
+      </figure>
+      <figure class="panel lc no rv d1">
+        <div class="lcv"><i>✕</i>Такой — не работает</div>
+        <div class="lscr"><img src="img/fit-no.webp" width="624" height="260" loading="lazy" alt="Фото главного экрана старой прошивки: четыре большие карточки — радио, телефон, EasyCon, очистка памяти"></div>
+        <figcaption>Большие карточки на весь экран — это старая прошивка. На ней GAP не работает.</figcaption>
+      </figure>
+      <figure class="panel lc no rv d2">
+        <div class="lcv"><i>✕</i>И такой — не работает</div>
+        <div class="lscr"><img src="img/fit-new.webp" width="724" height="302" loading="lazy" alt="Фото главного экрана более новой оболочки Belgee X70: слева машина и плитки «Рекомендации», справа большое окно «Мультимедиа»"></div>
+        <figcaption>Машина и «Рекомендации» слева, большое окно справа — более новая оболочка Belgee X70. На ней GAP тоже не работает.</figcaption>
+      </figure>
+    </div>
+    <p class="lcnote rv">Экран не похож ни на один из этих — значит, прошивка другая, и на ней GAP тоже не работает. Сомневаетесь — сверьте номер прошивки.</p>
+    <h3 class="fit-sub rv">Точно — по номеру прошивки</h3>
+    <div class="fit">
+      <div class="panel rv">
+        <h3>Введите номер прошивки</h3>
+        <div class="field"><input id="fwIn" placeholder="SW0NL3B0202H5177.00093" spellcheck="false" autocomplete="off" aria-label="Номер прошивки"></div>
+        <div class="fw-quick">Проверенные:
+          <button class="chip">SW0NL3B0202H5177.00093</button><button class="chip">SW0NL3B0120H5177.00090</button><button class="chip">SW0NL3B0411H5177.00115</button></div>
+        <div class="verdict" id="verdict"><div class="vi">?</div><div><b>Ждём номер</b><span>Начало SW0NL3B — у всех прошивок, и у более новых тоже. Совпасть должна вся строка: H5177 в середине и цифры после точки.</span></div></div>
+      </div>
+      <div class="panel where rv d1">
+        <h3>Где посмотреть</h3>
+        <ol>
+          <li>На экране машины откройте <b>настройки ГУ</b>.</li>
+          <li>Раздел <b>«О системе»</b>.</li>
+          <li>Строка, которая начинается с <b>SW0NL3B</b>, — это и есть прошивка.</li>
+        </ol>
+        <div class="swl">SW0NL3B0202<mark>H5177</mark>.<mark>00093</mark><small>H5177 — у всех подходящих, цифры после точки — номер: «93-я прошивка»</small></div>
+        <p class="note" style="margin-top:16px">На неподходящей прошивке GAP установится, но не отправит машине ни одной команды и покажет почему.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- УСТАНОВКА -->
+<section id="install">
+  <div class="wrap">
+    <div class="rv center"><div class="kicker">Бесплатно · пошагово</div><h2>Скачать и установить</h2>
+      <p class="lead">Для тех, кто никогда не ставил приложения на штатную магнитолу. Скачивайте только здесь — ссылки ведут на страницу проекта на GitHub. Если GAP вам установили за деньги, вы платили за работу установщика, а не за приложение.</p>
+      <div class="tabs itabs" id="flowTabs">
+        <button class="on" data-f="install">Установить</button><button data-f="update">Обновить</button><button data-f="models">Голос точнее</button><button data-f="aa">Android Auto</button><button data-f="remove">Удалить</button>
+      </div>
+    </div>
+    <div class="inst rv">
+      <div class="panel steps" id="steps"></div>
+      <div class="panel view" id="view"></div>
+    </div>
+    <div class="give-row rv">
+      <a class="give" href="https://queryparams.github.io/gap-smart-tool/donate.html"><i><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21s-7.5-4.6-9.6-9.2C.9 8.5 3 4.5 6.8 4.5c2.1 0 3.6 1.1 4.6 2.6l.6.9.6-.9c1-1.5 2.5-2.6 4.6-2.6 3.8 0 5.9 4 4.4 7.3C19.5 16.4 12 21 12 21z"/></svg></i><div><b>Поддержать автора</b><small>GAP бесплатный. Пригодился — поддержите переводом на любую сумму</small></div></a>
+    </div>
+  </div>
+</section>
+
+<!-- ЧЕГО НЕ БУДЕТ -->
+<section id="nope">
+  <div class="wrap">
+    <div class="rv center"><div class="kicker">Чтобы не ждать зря</div><h2>Чего в GAP не будет</h2>
+      <p class="lead">GAP не лезет в прошивку машины и в железо — чтобы ничего не сломать. Поэтому кое-что сделать нельзя.</p></div>
+    <div class="nope rv" id="nopeList">
+      <div><b>Люк</b><span>Положение видно, но открыть или закрыть его из GAP нельзя.</span></div>
+      <div><b>Память сидений</b><span>Сохранять и вызывать положения водительского сиденья нельзя.</span></div>
+      <div><b>Регистратор с камер</b><span>Камеры заняты штатным круговым обзором.</span></div>
+      <div><b>Звук Bluetooth получше</b><span>Ограничение зашито в системной программе Bluetooth, а в систему магнитолы GAP не лезет.</span></div>
+      <div><b>Аварийка при открытии дверей</b><span>Это настраивает только дилер.</span></div>
+      <div><b>Свободный разговор, как с ассистентом</b><span>Магнитоле не хватит мощности, поэтому команды — по списку.</span></div>
+      <div class="x"><b>Значок GAP в штатной панели</b><span>Верхнюю и нижнюю панели магнитолы GAP не меняет.</span></div>
+      <div class="x"><b>Помощники водителю и режимы двигателя</b><span>Безопасность GAP не трогает.</span></div>
+      <div class="x"><b>Прошивки старее 86 и новее 115</b><span>Там другая версия Android и другие интерфейсы: это месяцы разработки с машиной под рукой — для бесплатного проекта слишком.</span></div>
+    </div>
+    <div class="center rv" style="margin-top:20px"><button class="btn small" id="nopeMore">Показать всё</button></div>
+    <div class="later rv" id="fuel">
+      <i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.5"/></svg></i>
+      <div><b>Топливо, расход, запас хода</b>
+        <span>Машина не передаёт их магнитоле, поэтому в GAP их нет. Возможно, появятся через отдельный адаптер — без сроков и обещаний. Если появятся, напишем в <a href="#changes">«Что нового»</a>.</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ВОПРОСЫ -->
+<section id="faq">
+  <div class="wrap">
+    <div class="rv center"><div class="kicker">Прежде чем спрашивать</div><h2>Вопросы и ответы</h2>
+      <p class="lead">Напишите своими словами — найдём ответ.</p></div>
+    <div class="faq-top rv">
+      <label class="search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <input id="fq" placeholder="Например: слетит ли гарантия, не открывается окно, Android Auto" autocomplete="off"></label>
+      <div class="tabs" id="fcat"><button class="on" data-c="all">Все</button><button data-c="start">Перед установкой</button><button data-c="install">Установка</button><button data-c="use">Работа</button><button data-c="trouble">Не работает</button></div>
+    </div>
+    <div class="faq" id="faqList"></div>
+    <div class="none" id="faqNone">Не нашли ответ? Загляните в <a href="guide.html">руководство</a> — там описан каждый экран и каждая настройка. Нашли ошибку в приложении — <a href="#help">как сообщить, ниже</a>.</div>
+  </div>
+</section>
+
+<!-- ДЗЕН ПРОЕКТА -->
+<section id="zen">
+  <div class="wrap">
+    <div class="rv center"><div class="kicker">Сделано для себя — выложено для всех</div><h2>Дзен проекта</h2>
+      <p class="lead">GAP делает один человек для своей машины и бесплатно делится им с остальными. Это не сервис и не заказ.</p></div>
+    <ol class="zen rv">
+      <li><b>Один автор, без команды</b><span>Приложение делается в свободное от работы и семьи время. Разработка, проверка в машине, ответы на вопросы — всё это один человек.</span></li>
+      <li><b>Для себя, а не на заказ</b><span>В GAP появляется то, что нужно автору в его машине. Просьбы о доработках не принимаются — ни бесплатно, ни за деньги.</span></li>
+      <li><b>Обновления — когда готовы</b><span>Сроков нет: приложение дорабатывается по мере сил и свободного времени, новая версия выходит, когда готова.</span></li>
+      <li><b>Ошибки приложения — первыми</b><span>Ошибки самого приложения исправляются в первую очередь — <a href="#help">как сообщить, ниже</a>. Сбои магнитолы и машины к ним не относятся.</span></li>
+      <li><b>Сначала ответы, потом вопросы</b><span>Бесплатно — значит без техподдержки. Частые вопросы разобраны <a href="#faq">выше</a> и в <a href="guide.html">руководстве</a>.</span></li>
+      <li class="give"><b>Поддержка — добровольная</b><span>Спасибо всем, кто поддержал: это помогает проекту развиваться. Не поддержали — ваше право. Перевод не даёт приоритета, особого отношения и права на доработки.</span></li>
+    </ol>
+  </div>
+</section>
+
+<!-- ЕСЛИ НЕ РАБОТАЕТ -->
+<section id="help">
+  <div class="wrap">
+    <div class="rv center"><div class="kicker">Если что-то не так</div><h2>Сообщить об ошибке</h2>
+      <p class="lead">Сюда — только об ошибках самого приложения: команда не выполнилась, экран завис, приложение закрылось.
+        Сбои магнитолы, штатных приложений, телефона и систем машины — не ошибки приложения, и исправить их оно не может. Было так и до установки — значит, дело не в нём.</p></div>
+    <div class="help">
+      <div class="panel rv"><div class="n">01</div><h3>Сохраните журнал</h3><p>Вставьте флешку в USB машины. В приложении: «Настройки» → «Диагностические данные» → «Сохранить на флешку» — оно покажет, куда сохранило.</p>
+        <p>На компьютере журнал — на флешке, в папке<br><code class="lpath">Android / data / io.github.queryparams.gaptool / files / gaptool_1229_143005</code>
+          Цифры — дата и время сохранения. Запакуйте эту папку в ZIP.</p>
+        <p class="note">Приложение не открывается — возьмите папку <code>gaptool_…</code> прямо на флешке установки: её оставляет каждая попытка установить.</p></div>
+      <div class="panel rv d1"><div class="n">02</div><h3>Опишите ошибку</h3><p>В <a href="https://github.com/queryParams/gap-smart-tool/issues/new/choose">Issues на GitHub</a>: что делали, что ожидали, что вышло, и приложите ZIP с журналом.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ЧТО НОВОГО -->
+<section id="changes">
+  <div class="wrap">
+    <div class="rv center"><div class="kicker">История версий</div><h2>Что нового</h2>
+      <p class="lead">Обновляется по воздуху или флешкой — <a href="#install" data-flow="update">как обновить</a>.</p></div>
+    <div class="chg" id="chg">
+      <div class="panel chg-none"><p>Список изменений каждой версии — на странице проекта.</p><a class="btn" href="https://github.com/queryParams/gap-smart-tool/releases">Все версии на GitHub</a></div>
+    </div>
+  </div>
+</section>
+
+<footer class="foot">
+  <div class="wrap">
+    <div>
+      <a class="logo" href="#" style="align-items:flex-start"><b>GAP</b><small>SMART TOOL</small></a>
+      <p style="margin-top:16px">Бесплатное приложение для штатной магнитолы Geely Atlas Pro и Belgee X70. Сделано для себя и выложено для всех.</p>
+      <p>Неофициальное: не связано с Geely и производителем ГУ и ими не проверялось. Решение поставить его — ваше, и за последствия, в том числе по гарантии, отвечаете вы, даже если устанавливал кто-то другой. Названия Geely, Atlas Pro, Belgee и X70 — товарные знаки их владельцев.</p>
+      <a class="donate" href="https://queryparams.github.io/gap-smart-tool/donate.html"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21s-7.5-4.6-9.6-9.2C.9 8.5 3 4.5 6.8 4.5c2.1 0 3.6 1.1 4.6 2.6l.6.9.6-.9c1-1.5 2.5-2.6 4.6-2.6 3.8 0 5.9 4 4.4 7.3C19.5 16.4 12 21 12 21z"/></svg>Поддержать автора</a>
+    </div>
+    <div>
+      <h4>Проект</h4>
+      <ul>
+        <li><a href="#zen">Дзен проекта</a></li>
+        <li><a href="https://github.com/queryParams/gap-smart-tool">Страница на GitHub</a></li>
+        <li><a href="https://github.com/queryParams/gap-smart-tool/releases">Все версии</a></li>
+        <li><a href="guide.html">Подробное руководство</a></li>
+        <li><a href="https://github.com/queryParams/gap-smart-tool/issues/new/choose">Сообщить о проблеме</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Рядом</h4>
+      <ul>
+        <li><a href="https://github.com/queryParams/OvertakeLink">OvertakeLink — Android Auto по Wi-Fi</a></li>
+        <li><a href="https://github.com/queryParams/gap-smart-tool/blob/main/LICENSE">Лицензия</a></li>
+        <li><a href="https://github.com/queryParams/gap-smart-tool/blob/main/NOTICE">Сторонние компоненты</a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+
+<!-- окно с экраном -->
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-labelledby="lbT">
+  <div class="panel lb-box">
+    <div class="lb-head"><div><h3 id="lbT"></h3><p id="lbP"></p></div><button class="lb-x" id="lbX" aria-label="Закрыть">×</button></div>
+    <div class="lb-shots" id="lbShots"></div>
+    <ul class="lb-list" id="lbList"></ul>
+  </div>
+</div>
+
+<!-- поддержать автора: реквизиты здесь же, без отдельной страницы -->
+<div class="lb" id="dn" role="dialog" aria-modal="true" aria-labelledby="dnT">
+  <div class="panel lb-box dn-box">
+    <div class="lb-head"><div><h3 id="dnT">Поддержать автора</h3><p>GAP бесплатный и без рекламы. Перевод — на карту Сбербанка по номеру, любая сумма.</p></div><button class="lb-x" id="dnX" aria-label="Закрыть">×</button></div>
+    <div class="dn-card">
+      <small>Карта Сбербанка</small>
+      <b class="dn-num">2202 2088 7002 0337</b>
+      <span>Илья А.</span>
+    </div>
+    <button class="btn gold dn-copy" type="button" data-copy="2202208870020337">Скопировать номер</button>
+    <div class="dn-by"><span>Перевод из Беларуси: банк спросит имя получателя латиницей</span><b>Ilya Afonin</b><button class="dn-mini" type="button" data-copy="Ilya Afonin">Скопировать имя</button></div>
+    <p class="dn-foot">Приложение своего банка → перевод по номеру карты → вставьте номер.</p>
+  </div>
+</div>
+
+<!-- помощник -->
+<button class="ask" id="ask"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .8-1 1.5M12 16.5h.01"/></svg><span>Есть вопрос?</span></button>
+<div class="askp" id="askp" role="dialog" aria-label="Вопросы">
+  <div class="ah"><div><b>Спросите своими словами</b><small>Ищу ответ в вопросах и инструкции</small></div><button class="lb-x" id="askX" aria-label="Закрыть">×</button></div>
+  <label class="search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="askIn" placeholder="Например: где скачать?" autocomplete="off"></label>
+  <div class="ares" id="askRes"></div>
+  <a class="afoot" href="guide.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path d="M4 19V5M8 7h7M8 11h7"/></svg><span>Руководство: все экраны и настройки</span><em>→</em></a>
+</div>
+
+<script src="js/site.js"></script>
+</body>
+</html>
