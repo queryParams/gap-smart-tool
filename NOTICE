@@ -5,41 +5,43 @@ Copyright (C) 2026 queryParams
 Приложение бесплатное. Если его установили вам за деньги — вы заплатили за работу установщика, а не за приложение.
 Название «GAP Smart Tool» лицензия не передаёт (раздел 6): изменённые версии выпускайте под другим названием.
 Приложение предоставляется «КАК ЕСТЬ», без гарантий (раздел 7); автор не отвечает за последствия его использования
-(раздел 8), в том числе за работу машины и гарантию на неё.
+(раздел 8), в том числе за работу машины и гарантию на неё. Риски — на том, кто решил поставить приложение себе, даже
+если устанавливал кто-то другой.
 
-GAP Smart Tool — независимый проект, он не связан с Geely, Neusoft и их партнёрами и не одобрен ими.
+GAP Smart Tool — независимый проект, он не связан с Geely, Belgee, ECARX, Neusoft и их партнёрами и не одобрен ими.
 Geely, Atlas и другие названия — товарные знаки их владельцев и упоминаются только для указания совместимости.
 Шрифт Geely в проект не входит: приложение берёт его из системы головного устройства, если он там есть.
 
 Сторонние компоненты
 --------------------
+Текст Apache License 2.0 — в файле LICENSE. Остальные тексты лицензий — в папке licenses: MIT ONNX Runtime —
+MIT-ONNX-Runtime.txt, лицензии библиотек, встроенных в ONNX Runtime (Protobuf, RE2, Abseil и др.), —
+ONNX-Runtime-ThirdPartyNotices.txt, лицензии библиотек, встроенных в sherpa-onnx (Darts-clone, KISS FFT, utf8proc,
+nlohmann/json, fastcluster и др.), — sherpa-onnx-ThirdPartyNotices.txt.
 
 sherpa-onnx — https://github.com/k2-fsa/sherpa-onnx
   Apache License 2.0. Copyright Xiaomi Corporation and the k2-fsa contributors.
-  Java-классы в app/src/main/java/com/k2fsa/sherpa/onnx взяты из sherpa-onnx v2.0.1 (java-api и kotlin-api);
-  в APK входит библиотека libsherpa-onnx-jni.so той же версии.
+  Java-классы взяты из sherpa-onnx v2.0.1 (java-api и kotlin-api); в APK входит библиотека libsherpa-onnx-jni.so той
+  же версии вместе со своими библиотеками — их список и лицензии в sherpa-onnx-ThirdPartyNotices.txt.
 
 ONNX Runtime — https://github.com/microsoft/onnxruntime
-  MIT License. Copyright Microsoft Corporation. Встроена в libsherpa-onnx-jni.so.
+  MIT License. Copyright Microsoft Corporation. Встроена в libsherpa-onnx-jni.so (версия 1.28.2) вместе со своими
+  библиотеками (Protobuf, RE2, Abseil, FlatBuffers и др.) — их лицензии в ONNX-Runtime-ThirdPartyNotices.txt.
 
 Модель распознавания речи — sherpa-onnx-streaming-zipformer-small-ru-vosk-int8 (Vosk, Alpha Cephei)
   https://huggingface.co/csukuangfj/sherpa-onnx-streaming-zipformer-small-ru-vosk-int8-2025-08-16
-  Apache License 2.0. В репозиторий не входит, скачивается tools/fetch_voice.sh; входит в APK.
+  Apache License 2.0. Входит в APK.
 
 Модели распознавания на выбор (в приложение не входят, их кладёт флешка):
   Vosk большая — sherpa-onnx-zipformer-ru-int8-2025-04-20 (Alpha Cephei, https://huggingface.co/alphacep/vosk-model-ru),
   Apache License 2.0.
   GigaAM v3 — https://github.com/salute-developers/GigaAM, MIT License. Copyright (c) 2024 GigaChat Team.
+  Тексты лицензий моделей — в архиве моделей (GapSmartTool-models.zip): models/LICENSE-GigaAM.txt, models/LICENSE-Vosk.txt.
 
 Голос — Piper ru_RU «irina» (medium) — https://github.com/rhasspy/piper
   Модель обучена на записях голоса «Irina» проекта RHVoice (https://github.com/RHVoice/RHVoice); лицензия набора
-  записей авторами модели не указана. Модель в проект и в APK не входит: ею озвучены готовые ответы приложения
-  (app/src/main/assets/voice, tools/make_voice.py).
+  записей авторами модели не указана. Модель в приложение не входит: ею озвучены готовые голосовые ответы приложения.
 
 Шрифт Saira (значок приложения) — https://fonts.google.com/specimen/Saira
   SIL Open Font License 1.1. Copyright The Saira Project Authors (Omnibus-Type). В значке — контуры букв;
-  сам шрифт в проект не входит.
-
-eSpeak NG — https://github.com/espeak-ng/espeak-ng
-  GNU GPL-3.0. Используется только при сборке на ПК: словарь произношения (tools/make_lexicon.py) и обучающие фразы (tools/asr_loop.py);
-  tools/tts_lexicon.txt построен им. В приложение не входит.
+  сам шрифт в приложение не входит.
